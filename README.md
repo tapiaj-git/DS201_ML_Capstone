@@ -1,6 +1,6 @@
 **©Content is made available under the CC-BY-NC-ND 4.0 license. Christian Lopez, lopezbec@lafayette.edu**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/153FnkVCNDhQ)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/153FnkVCNDhQUokTcHZU7wRRejkDyk2e9#scrollTo=MsirdR0gNW91)
 
 ## **WATCH TUTORIAL HERE -->** [![Watch Video](https://img.shields.io/badge/Watch_Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=g3paSYOn_oY)
 ## **Intro to Machine Learning Capstone Deliverable**
