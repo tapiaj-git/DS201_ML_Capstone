@@ -1,4 +1,3 @@
-**©Content is made available under the CC-BY-NC-ND 4.0 license. Christian Lopez, lopezbec@lafayette.edu**
 
 ## **Intro to Machine Learning Capstone Deliverable**
 
